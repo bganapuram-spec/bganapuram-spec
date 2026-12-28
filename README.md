@@ -1,44 +1,34 @@
-# 👋 Welcome to my profile
+# Hi, I'm Bhoomika 👋
 
-## Hi, I'm Bhoomika Ganapuram
+I'm an M.S. Computer Science student at Santa Clara University, graduating in June 2027. I build AI tools and data pipelines, and I like finding the mistakes nobody noticed.
 
-I'm a CS grad student at **Santa Clara University** (MS, 2027, GPA: 3.92) with a Bachelor's in CS from **Osmania University**, India.
+**Open to AI/ML and software internships, and full-time roles from June 2027.**
 
-💡 I'm a full-stack engineer and AI/ML enthusiast who loves building products that solve real problems, from an AI navigation app for the visually impaired to an agentic dermatology assistant.
+[Portfolio](https://bganapuram-spec.github.io) · [LinkedIn](https://www.linkedin.com/in/bhoomika-ganapuram-1a039328b/) · bhoomikaganapuram@gmail.com
 
-### 🛠️ What I work with
+## Open source
+- **[GeoAI](https://github.com/opengeos/geoai/pull/1189)**: fixed a bug that counted empty pixels as real data in satellite image statistics, and added tests. Merged December 2026.
 
-- **Languages:** Python, Java, SQL, C
-- **Frontend:** React, TypeScript, Tailwind CSS, React Native
-- **Backend:** Node.js, Express, REST APIs
-- **AI/ML:** PyTorch, TensorFlow, YOLOv5, LLMs, RAG, scikit-learn
-- **Cloud & DevOps:** AWS (EC2, S3, Lambda, SageMaker, Bedrock), Docker, Kubernetes, CI/CD
-- **Databases:** MongoDB, MySQL, Firebase
+## Projects
+- **[Drill Log Reader](https://github.com/bganapuram-spec/drilllog-reader)**: reads handwritten numbers from simulated scans of old drill logs, and flags the ones it isn't sure about. 94% of 9,600 cells correct. *PyTorch, OpenCV*
+- **[PatchGate](https://github.com/bganapuram-spec/holidayhacks)**: an AI agent that fixes security bugs, with a separate checker and a person approving each fix. *Python, LLM agents*
+- **[SkinGPT](https://github.com/bganapuram-spec/skingpt)**: detects skin conditions in photos, finds similar past cases and writes a report. *YOLOv5, RAG, LLaMA 3.1*
+- **[EntryWay](https://github.com/bganapuram-spec/entryway)**: ticketless event entry with QR codes. *MERN stack*
+- **[EventTracker](https://github.com/bganapuram-spec/EventTracker)**: mobile event app with location-aware notifications.
 
-### 🔬 Currently
+## Right now
+- **Geospatial research, SCU**: building mining and groundwater datasets for a lithium-mining study. I once traced a world population total that was 1.2 billion too low to a hidden no-data value.
+- **Investment Office, SCU**: prototyped an AI assistant that answers questions from live SEC filings.
+- **Human-Computer Interaction Lab, SCU**: developing a wellbeing app for people with ADHD.
 
-- **Developer, ADHD Wellbeing App (Research):** building a research-driven app to support wellbeing for people with ADHD
-- **Frugal Innovation Hub @ SCU:** engineering affordable, human-centered tech for social impact
+## Tools
+Python, SQL, TypeScript, PyTorch, scikit-learn, OpenCV, FastAPI, React, GeoPandas, Google Earth Engine, Docker, AWS
 
-### 🚀 Recent projects
+## A few wins
+- NPTEL Discipline Star in Machine Learning (top 1% in India)
+- 1st place at No Slop Hackathon and Weekend Jam Hackathon
 
-- **[SkinGPT](https://github.com/bganapuram-spec/skingpt):** agentic AI dermatology assistant with a ReAct loop, RAG memory and LLaMA 3.1
-- **[GuideEye](https://github.com/bganapuram-spec/GuideEye):** real-time AI navigation for the visually impaired using AWS SageMaker and Bedrock
-- **[EntryWay](https://github.com/bganapuram-spec/entryway):** ticketless QR-based entry system (MERN stack)
-- **[EventTracker](https://github.com/bganapuram-spec/EventTracker):** smart mobile event management app with location-aware notifications
-
-### 💼 Experience
-
-- **Software Engineer Intern @ EPAM Systems:** built a full-stack Gym Management App with React, Node.js, AWS and Kubernetes
-
-### 🏆 Achievements
-
-- NPTEL Discipline Star for academic excellence in Machine Learning
-- Won multiple college-level hackathons and coding competitions
-- MUN delegate at WHO conferences, representing global public health policy
-
----
-
+Then pin your best projects: on your profile, click Customize your pins and choose Drill Log Reader, holidayhacks, skingpt, entryway, EventTracker and GuideEye.
 📍 Based in California | Open to SWE and AI/ML internships and full-time roles
 
 📬 [bhoomikaganapuram@gmail.com](mailto:bhoomikaganapuram@gmail.com)
