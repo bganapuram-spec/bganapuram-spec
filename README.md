@@ -11,9 +11,10 @@ I'm an M.S. Computer Science student at Santa Clara University, graduating in Ju
 
 ## Projects
 - **[Drill Log Reader](https://github.com/bganapuram-spec/drilllog-reader)**: reads handwritten numbers from simulated scans of old drill logs, and flags the ones it isn't sure about. 94% of 9,600 cells correct. *PyTorch, OpenCV*
+- **[JobLens](https://github.com/bganapuram-spec/joblens)**: turns messy job postings into ten clean fields with a small AI model that runs on a laptop. *Python, local LLM, SQLite*
 - **[PatchGate](https://github.com/bganapuram-spec/holidayhacks)**: an AI agent that fixes security bugs, with a separate checker and a person approving each fix. *Python, LLM agents*
 - **[SkinGPT](https://github.com/bganapuram-spec/skingpt)**: detects skin conditions in photos, finds similar past cases and writes a report. *YOLOv5, RAG, LLaMA 3.1*
-- **[EntryWay](https://github.com/bganapuram-spec/entryway)**: ticketless event entry with QR codes. *MERN stack*
+- **[EntryWay](https://github.com/bganapuram-spec/entryway)**: web app for browsing tourist sites in India and adding tickets to a cart, with an admin dashboard. *React, Node.js, Express, MongoDB*
 - **[EventTracker](https://github.com/bganapuram-spec/EventTracker)**: mobile event app with location-aware notifications.
 
 ## Right now
@@ -28,7 +29,6 @@ Python, SQL, TypeScript, PyTorch, scikit-learn, OpenCV, FastAPI, React, GeoPanda
 - NPTEL Discipline Star in Machine Learning (top 1% in India)
 - 1st place at No Slop Hackathon and Weekend Jam Hackathon
 
-Then pin your best projects: on your profile, click Customize your pins and choose Drill Log Reader, holidayhacks, skingpt, entryway, EventTracker and GuideEye.
 📍 Based in California | Open to SWE and AI/ML internships and full-time roles
 
 📬 [bhoomikaganapuram@gmail.com](mailto:bhoomikaganapuram@gmail.com)
